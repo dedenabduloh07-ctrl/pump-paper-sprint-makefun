@@ -14,4 +14,4 @@ python3 main.py
 
 Standard library only, deterministic, no network.
 
-Bounty: https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899
+Entered in the [make.fun bounty](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899).
